@@ -1,0 +1,20 @@
+# משתני סביבה 
+.env
+.env.local
+.env.auth
+
+# ספריות פייתון וסביבה וירטואלית
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env/
+
+# הגדרות של VS Code
+.vscode/
+
+# קבצי לוג ומערכת
+*.log
+.DS_Store
